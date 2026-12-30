@@ -358,17 +358,26 @@ export default function ExpensesPage() {
                                 >
                                     <button
                                         type="button"
-                                        className="expenses__row"
+                                        className={`expenses__row ${expanded ? 'is-open' : ''}`}
                                         aria-expanded={expanded}
                                         onClick={() => setOpenId(expanded ? null : expense.id)}
                                     >
-                                        <h3>{expense.name}</h3>
-                                        <span>الكلي: {formatAmount(expense.total)}</span>
-                                        <span className="expenses__status">
+                                        <strong className="expenses__name">{expense.name}</strong>
+
+                                        <span className="expenses__total">
+                                            <small>الكلي</small>
+                                            {formatAmount(expense.total)}
+                                        </span>
+
+                                        <span className={`expenses__status ${settled ? 'is-settled' : 'is-pending'}`}>
                                             {settled ? 'مدفوع بالكامل' : `الباقي: ${formatAmount(left)}`}
                                         </span>
-                                        <span aria-hidden="true">{expanded ? '▴' : '▾'}</span>
+
+                                        <span className="expenses__chevron" aria-hidden="true">
+                                            {expanded ? '▴' : '▾'}
+                                        </span>
                                     </button>
+
 
                                     {expanded && (
                                         <div className="expenses__details">

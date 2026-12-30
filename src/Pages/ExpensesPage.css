@@ -184,3 +184,90 @@
 .expenses__row {
     cursor: pointer;
 }
+
+.expenses__row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto auto auto;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: right;
+    direction: rtl;
+    font-family: 'Cairo', 'Tajawal', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+    .expenses__row:hover {
+        background: #f9fafb;
+        border-color: #d1d5db;
+    }
+
+    .expenses__row.is-open {
+        border-color: #9ca3af;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+.expenses__name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1.4;
+}
+
+.expenses__total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151;
+    font-variant-numeric: tabular-nums;
+}
+
+    .expenses__total small {
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: #6b7280;
+    }
+
+.expenses__status {
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+    .expenses__status.is-settled {
+        background: #ecfdf5;
+        color: #047857;
+    }
+
+    .expenses__status.is-pending {
+        background: #fef3c7;
+        color: #b45309;
+    }
+
+.expenses__chevron {
+    font-size: 1rem;
+    color: #6b7280;
+    transition: transform 0.15s ease;
+}
+
+/* للموبايل */
+@media (max-width: 600px) {
+    .expenses__row {
+        grid-template-columns: 1fr auto;
+        row-gap: 8px;
+    }
+
+    .expenses__total {
+        align-items: flex-start;
+    }
+}
