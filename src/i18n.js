@@ -43,6 +43,9 @@ export const strings = {
         deleteWorker: 'حذف العامل',
         confirmShort: 'متأكد؟',
         confirmDeleteWorker: 'متأكد إنك بدك تحذف العامل؟ كل سجلاته وشهوره رح تنحذف، وما في رجعة.',
+        expensesPageTitle: 'المصاريف',
+        expensesTotal: 'الإجمالي',
+        comingSoon: 'قريباً — الصفحة قيد الإنشاء',
 
     },
     en: {
@@ -89,6 +92,9 @@ export const strings = {
         deleteWorker: 'Delete worker',
         confirmDeleteWorker: 'Delete this worker? All their records will be removed. This cannot be undone.',
         confirmShort: 'Sure?',
+        expensesPageTitle: 'Expenses',
+        expensesTotal: 'Total',
+        comingSoon: 'Coming soon — page under construction',
 
 
     },

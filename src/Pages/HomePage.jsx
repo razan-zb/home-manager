@@ -15,6 +15,10 @@ export default function HomePage() {
                 <Link className="home__btn" to="/salon">
                     {t.salon}
                 </Link>
+                <Link className="home__btn" to="/expenses">
+                    {t.expensesPageTitle}
+                </Link>
+
             </nav>
         </div>
     );

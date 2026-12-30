@@ -1,0 +1,187 @@
+.expenses {
+    --expense-red: #b42318;
+    --expense-green: #067647;
+    --expense-border: #dce2ea;
+}
+
+.expenses__top,
+.expenses__toolbar,
+.expenses__actions,
+.expenses__payments li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.expenses__top,
+.expenses__toolbar {
+    justify-content: space-between;
+}
+
+.expenses__month {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.expenses__summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-block: 12px;
+}
+
+.expenses__stat {
+    display: grid;
+    gap: 4px;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+    .expenses__stat strong {
+        font-size: 1.5rem;
+        overflow-wrap: anywhere;
+    }
+
+.expenses__stat--debt {
+    color: var(--expense-red);
+    background: #fff1f0;
+}
+
+.expenses__stat--paid {
+    color: var(--expense-green);
+    background: #ecfdf3;
+}
+
+.expenses__body {
+    display: grid;
+    align-content: start;
+    gap: 12px;
+}
+
+.expenses__toolbar h2,
+.expenses__form h3 {
+    margin: 0;
+}
+
+.expenses__list,
+.expenses__payments {
+    display: grid;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.expenses__item,
+.expenses__form {
+    border: 1px solid var(--expense-border);
+    border-radius: 12px;
+    background: #fff;
+    color: #182230;
+}
+
+.expenses__item {
+    border-inline-start: 4px solid var(--expense-red);
+}
+
+.expenses__item--paid {
+    border-inline-start-color: var(--expense-green);
+    background: #ecfdf3;
+}
+
+.expenses .expenses__row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    background: transparent;
+    text-align: start;
+}
+
+.expenses__row strong {
+    flex: 1 1 100px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.expenses__status,
+.expenses__error {
+    color: var(--expense-red);
+}
+
+.expenses__item--paid .expenses__status {
+    color: var(--expense-green);
+}
+
+.expenses__details,
+.expenses__form {
+    padding: 12px;
+}
+
+.expenses__details,
+.expenses__payments li {
+    border-block-start: 1px solid var(--expense-border);
+}
+
+    .expenses__details p,
+    .expenses__payments li span {
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+.expenses__payments li {
+    padding-block: 8px;
+}
+
+.expenses__form,
+.expenses__form label {
+    display: grid;
+    gap: 8px;
+}
+
+    .expenses__form .expenses__checkbox {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+    }
+
+.expenses input:not([type="checkbox"]),
+.expenses textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 8px;
+    border: 1px solid var(--expense-border);
+    border-radius: 8px;
+    background: #fff;
+    color: #182230;
+    font: inherit;
+}
+
+.expenses__actions button,
+.expenses__payments button,
+.expenses .expenses__primary {
+    padding: 8px 12px;
+    border: 1px solid var(--expense-border);
+    border-radius: 8px;
+    background: #fff;
+    color: #182230;
+    font: inherit;
+    cursor: pointer;
+}
+
+.expenses .expenses__primary {
+    border-color: #175cd3;
+    background: #175cd3;
+    color: #fff;
+}
+
+.expenses__row {
+    cursor: pointer;
+}
+س

@@ -5,6 +5,7 @@ import LogPage from './Pages/LogPage';
 import SalonPage from './Pages/SalonPage';
 import WorkerPage from './Pages/WorkerPage';
 import MonthPage from './Pages/MonthPage';
+import ExpensesPage from './Pages/ExpensesPage';
 
 const WORKERS_KEY = 'home-manager-workers';
 
@@ -114,7 +115,9 @@ export default function App() {
 
 
                     }
+
                 />
+                <Route path="/expenses" element={<ExpensesPage />} />
             </Routes>
         </HashRouter>
     );
